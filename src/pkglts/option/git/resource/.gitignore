@@ -26,6 +26,10 @@ develop-eggs/
 lib/
 lib64/
 
+# env
+.env
+.envrc
+
 # editors
 .idea/
 
